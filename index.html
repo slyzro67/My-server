@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="SLYZRO NETWORK Minecraft server store demo">
+  <title>SLYZRO NETWORK | Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">S</span> SLYZRO <small>NETWORK</small></a>
+    <nav><a href="#home">Home</a><a href="#store">Store</a><a href="#how">How to buy</a></nav>
+    <button class="cart-button" id="cart-open" aria-label="Open cart">Cart <span id="cart-count">0</span></button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">MINECRAFT JAVA + BEDROCK</p>
+        <h1>YOUR ADVENTURE.<br><span>YOUR NETWORK.</span></h1>
+        <p class="intro">Support the server and unlock optional ranks and perks. This is a demo store — no real payments are collected.</p>
+        <div class="hero-actions">
+          <a class="primary-link" href="#store">Browse store</a>
+          <button class="secondary-button" id="copy-ip">Copy server IP</button>
+        </div>
+        <p class="ip-line">Server: <code id="server-ip">play.example.com</code> <span id="copy-status" role="status"></span></p>
+      </div>
+      <div class="hero-card">
+        <div class="cube">✦</div>
+        <p class="card-label">WELCOME TO</p>
+        <h2>SLYZRO<br>NETWORK</h2>
+        <p>Survive · Build · Explore</p>
+        <span class="status"><i></i> DEMO STORE</span>
+      </div>
+    </section>
+
+    <section class="section" id="store">
+      <div class="section-heading">
+        <div><p class="eyebrow">NETWORK STORE</p><h2>Choose your rank</h2></div>
+        <p>Demo products and sample prices. Edit them in <code>script.js</code>.</p>
+      </div>
+      <div class="products" id="products"></div>
+    </section>
+
+    <section class="how section" id="how">
+      <p class="eyebrow">SIMPLE & CLEAR</p>
+      <h2>How this demo works</h2>
+      <div class="steps">
+        <article><b>01</b><h3>Choose a rank</h3><p>Add a demo package to your cart.</p></article>
+        <article><b>02</b><h3>Review your cart</h3><p>Check quantities and the sample total.</p></article>
+        <article><b>03</b><h3>Demo checkout</h3><p>Creates a sample order on this page only. It does not charge anyone or deliver ranks.</p></article>
+      </div>
+    </section>
+  </main>
+
+  <footer><strong>SLYZRO NETWORK</strong><span>Unofficial Minecraft server store demo. Not affiliated with Mojang or Microsoft.</span><span>© <span id="year"></span> SLYZRO NETWORK</span></footer>
+
+  <div class="overlay" id="overlay" hidden></div>
+  <aside class="cart-panel" id="cart-panel" aria-label="Shopping cart" aria-hidden="true">
+    <div class="cart-head"><div><p class="eyebrow">YOUR ORDER</p><h2>Shopping cart</h2></div><button class="close-button" id="cart-close" aria-label="Close cart">×</button></div>
+    <div id="cart-items" class="cart-items"><p class="empty">Your cart is empty.</p></div>
+    <div class="cart-foot"><div class="total"><span>Demo total</span><strong id="cart-total">NPR 0</strong></div><button class="checkout-button" id="checkout">Demo checkout</button><p class="fine-print">No payment is taken. This is a front-end demonstration only.</p></div>
+  </aside>
+
+  <div class="modal-wrap" id="modal-wrap" hidden>
+    <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="close-button modal-close" id="modal-close" aria-label="Close">×</button>
+      <p class="eyebrow">DEMO ONLY</p><h2 id="modal-title">Sample order created</h2>
+      <p id="order-message">Your demo order has been created in this browser. No payment was made and no rank was delivered.</p>
+      <button class="primary-link modal-done" id="modal-done">Done</button>
+    </section>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
